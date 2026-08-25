@@ -1,0 +1,5 @@
+*.log
+build/
+target/
+node_modules/
+dist/

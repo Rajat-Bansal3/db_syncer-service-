@@ -1,0 +1,26 @@
+{
+  "local_db_type": "mssql",
+  "target_table": "employees",
+  "primary_key_column": "id",
+  "poll_interval_seconds": 60,
+  "auth_key": "cat",
+  "mappings": [
+    {
+      "local_field": "machine_id",
+      "remote_field": "machine_no"
+    },
+    {
+      "local_field": "employee_id",
+      "remote_field": "bio_id"
+    },
+    {
+      "local_field": "punched_at",
+      "remote_field": "punch_time"
+    }
+  ],
+  "host": "localhost",
+  "port": "1433",
+  "db_user": "sa",
+  "db_password": "YourStrong@Passw0rd",
+  "db_name": "master"
+}
